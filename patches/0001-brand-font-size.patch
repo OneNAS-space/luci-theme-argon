@@ -1,5 +1,14 @@
+From 93922a5ef7b7fc87a44fae6bbb134e32a0942004 Mon Sep 17 00:00:00 2001
+From: Jackie Han <jackie.han@gmail.com>
+Date: Tue, 15 Dec 2026 06:13:53 +0800
+Subject: [PATCH] Decrease brand font size from 1.8rem to 1.5rem
+
+---
+ less/layout.less | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
 diff --git a/less/layout.less b/less/layout.less
-index b5ba9a2..d7817f7 100644
+index 9c43655..3ffd49e 100644
 --- a/less/layout.less
 +++ b/less/layout.less
 @@ -43,7 +43,7 @@
@@ -8,6 +17,6 @@ index b5ba9a2..d7817f7 100644
              margin: 0 2rem;
 -            font-size: 1.8rem;
 +            font-size: 1.5rem;
-             font-family: "TypoGraphica";
+             font-family: var(--font-family-brand);
              color: var(--sidebar-brand-color);
              text-decoration: none;
