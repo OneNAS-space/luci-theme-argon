@@ -1,0 +1,31 @@
+name: Keepalive
+
+on:
+  schedule:
+    - cron: '0 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Re-enable all non-manually-disabled workflows
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          gh api "repos/${GH_REPO}/actions/workflows" --paginate \
+            --jq '.workflows[] | select(.state != "disabled_manually") | "\(.id)\t\(.path)"' |
+          while IFS=$'\t' read -r id path; do
+            echo "Enabling: $path"
+            gh workflow enable "$id"
+          done
+
+          echo "---- Current states ----"
+          gh api "repos/${GH_REPO}/actions/workflows" --paginate \
+            --jq '.workflows[] | "\(.path)\t\(.state)"'
