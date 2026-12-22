@@ -1,0 +1,25 @@
+Subject: [PATCH] Tabs: reduce horizontal padding from 0.8rem to 0.6rem
+
+---
+diff --git a/less/components/tabs.less b/less/components/tabs.less
+index 753d6cc..86daa80 100644
+--- a/less/components/tabs.less
++++ b/less/components/tabs.less
+@@ -55,7 +55,7 @@
+     a {
+       text-decoration: none;
+       color: var(--tab-inactive-color);
+-      padding: 0.5rem 0.8rem;
++      padding: 0.5rem 0.6rem;
+     }
+   }
+ }
+@@ -76,7 +76,7 @@
+     a {
+       text-decoration: none;
+       color: var(--tab-inactive-color);
+-      padding: 0.5rem 0.8rem;
++      padding: 0.5rem 0.6rem;
+     }
+ 
+   }
