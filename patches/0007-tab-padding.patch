@@ -10,7 +10,7 @@ index 753d6cc..86daa80 100644
        text-decoration: none;
        color: var(--tab-inactive-color);
 -      padding: 0.5rem 0.8rem;
-+      padding: 0.5rem 0.6rem;
++      padding: 0.5rem 0.7rem;
      }
    }
  }
@@ -19,7 +19,7 @@ index 753d6cc..86daa80 100644
        text-decoration: none;
        color: var(--tab-inactive-color);
 -      padding: 0.5rem 0.8rem;
-+      padding: 0.5rem 0.6rem;
++      padding: 0.5rem 0.7rem;
      }
  
    }
