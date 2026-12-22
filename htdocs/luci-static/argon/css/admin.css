@@ -1398,7 +1398,7 @@ header .header-actions {
 .tabs li a {
   text-decoration: none;
   color: var(--tab-inactive-color);
-  padding: 0.5rem 0.8rem;
+  padding: 0.5rem 0.6rem;
 }
 .cbi-tabmenu {
   color: white;
@@ -1416,7 +1416,7 @@ header .header-actions {
 .cbi-tabmenu li a {
   text-decoration: none;
   color: var(--tab-inactive-color);
-  padding: 0.5rem 0.8rem;
+  padding: 0.5rem 0.6rem;
 }
 .cbi-tabmenu li[class~="cbi-tab"] {
   border-bottom: 0.18751rem solid var(--tab-color);
